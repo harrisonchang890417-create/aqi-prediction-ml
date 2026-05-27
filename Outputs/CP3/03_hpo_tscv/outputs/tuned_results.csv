@@ -1,0 +1,4 @@
+Model,BestParams,MAE_Test,RMSE_Test,R2_Test
+ElasticNet Regression (Tuned),"{'l1_ratio': np.float64(0.7000000000000001), 'alpha': np.float64(0.029763514416313176)}",6.9896,8.0479,0.6592
+Random Forest Regressor (Tuned),"{'n_estimators': 600, 'min_samples_split': 5, 'min_samples_leaf': 1, 'max_features': None, 'max_depth': 16}",7.0476,8.1501,0.6505
+Gradient Boosting Regressor (Tuned),"{'subsample': 1.0, 'n_estimators': 500, 'max_depth': 4, 'learning_rate': 0.03}",6.756,8.0433,0.6596

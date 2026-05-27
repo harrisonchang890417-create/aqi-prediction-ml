@@ -1,0 +1,7 @@
+Model,|MAE_TS-Test|,|MAE_KF-Test|,|RMSE_TS-Test|,|RMSE_KF-Test|,|R2_TS-Test|,|R2_KF-Test|
+Linear Regression,0.5294,0.9964,1.227,0.2621,0.0234,0.0754
+Ridge Regression,0.4839,1.1043,0.5127,0.4558,0.0655,0.103
+ElasticNet Regression,0.8699,0.2772,2.6791,0.7099,0.0825,0.0224
+Support Vector Regression (RBF),1.8738,1.5219,5.1219,4.5399,0.293,0.3293
+Random Forest Regressor,0.6802,1.3214,1.0727,0.6959,0.0405,0.1202
+Gradient Boosting Regressor (sklearn),0.1374,0.8704,1.6,0.3971,0.0007,0.0955

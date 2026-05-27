@@ -1,0 +1,6 @@
+rule,support,confidence,lift
+temp_mean:high & wind_mean_kmh:low -> high_pm25,0.079,0.6582,1.8183
+abs_hum_max_gm3:high & wind_mean_kmh:low -> high_pm25,0.107,0.6355,1.7556
+pressure_mean_hpa:low & wind_mean_kmh:low -> high_pm25,0.079,0.6076,1.6784
+cloud_mean:mid & wind_mean_kmh:low -> high_pm25,0.109,0.5963,1.6473
+cloud_mean:low & wind_mean_kmh:low -> high_pm25,0.083,0.5904,1.6308

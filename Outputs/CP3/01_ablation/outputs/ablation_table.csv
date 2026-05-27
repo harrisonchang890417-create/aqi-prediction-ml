@@ -1,0 +1,10 @@
+Dataset_eng,Model,MAE_eng,RMSE_eng,R2_eng,Dataset_org,MAE_org,RMSE_org,R2_org,Delta_MAE_Eng-Org,Delta_RMSE_Eng-Org,Delta_R2_Eng-Org
+engineered,Baseline(prev-day),7.8539,10.8633,0.379,original,7.9432,10.9248,0.3572,-0.0892,-0.0615,0.0218
+engineered,LinearRegression,7.4991,10.1119,0.462,original,9.825,12.9183,0.1013,-2.326,-2.8064,0.3607
+engineered,Ridge,7.2353,9.81,0.4936,original,9.4071,12.3191,0.1827,-2.1718,-2.5091,0.3109
+engineered,ElasticNet,6.3727,8.6792,0.6036,original,8.5462,11.0683,0.3403,-2.1735,-2.389,0.2634
+engineered,SVR,5.9344,8.1266,0.6525,original,7.6517,9.6084,0.5028,-1.7173,-1.4817,0.1497
+engineered,RandomForest,6.1668,7.9904,0.664,original,7.2565,9.1853,0.5456,-1.0896,-1.1949,0.1184
+engineered,GradientBoosting,6.2476,8.0864,0.6559,original,7.3138,9.5775,0.506,-1.0662,-1.4912,0.1499
+engineered,XGBoost,5.7601,7.7086,0.6873,original,7.7085,9.5726,0.5065,-1.9484,-1.864,0.1808
+engineered,LightGBM,6.886,8.7177,0.6001,original,8.3105,10.3843,0.4193,-1.4245,-1.6667,0.1808
